@@ -693,11 +693,11 @@
     "endDate": "20261206T120000"
   },
   {
-    "summary": "PLC Only - No Meeting",
-    "description": "Type: Meeting\\nLocation: \\n",
+    "summary": "PLC only meeting",
+    "description": "Remarks: Patrol Leaders Council meeting - no regular meeting\\nDescription: First meeting of the new Patrol Leaders Council (PLC)!\\nPLC members are the Senior Patrol Leader\\, the Assistant Senior Patrol Leaders\\, the Patrol Leaders\\, Troop Guide and Scribe (to take meeting notes).",
     "location": "",
-    "startDate": "20261207",
-    "endDate": "20261208"
+    "startDate": "20261207T190000",
+    "endDate": "20261207T203000"
   },
   {
     "summary": "Troop Committee Meeting",
@@ -710,15 +710,15 @@
     "summary": "Meeting - Holiday Party",
     "description": "Type: Meeting\\nLocation: \\n",
     "location": "",
-    "startDate": "20261214",
-    "endDate": "20261215"
+    "startDate": "20261214T190000",
+    "endDate": "20261214T203000"
   },
   {
     "summary": "Meeting",
     "description": "Type: Meeting\\nLocation: American Legion\\n",
     "location": "American Legion",
-    "startDate": "20261221",
-    "endDate": "20261222"
+    "startDate": "20261221T190000",
+    "endDate": "20261221T203000"
   },
   {
     "summary": "2027 Klondike Derby",
